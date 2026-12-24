@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>188023神秘电影_悬疑迷影片单_暗夜观影指南</title>
+<meta name="description" content="188023神秘电影开启暗夜观影世界，精选悬疑迷影片单、幕后解析与放映资讯，带你读懂每一帧密码与伏笔。">
+<meta name="keywords" content="188023神秘电影,悬疑电影,迷影,暗夜观影">
+<link rel="canonical" href="https://www.example.com/188023-mystery-film">
+<meta property="og:title" content="188023神秘电影_悬疑迷影片单_暗夜观影指南">
+<meta property="og:description" content="精选悬疑迷影片单、幕后解析与放映资讯，带你读懂每一帧隐藏的密码与伏笔。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2b1d6b;
+  --brand-2:#6b4cd6;
+  --accent:#e8b93a;
+  --ink:#1a1a24;
+  --ink-2:#4a4a5c;
+  --line:#e2e0ee;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(43,29,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(43,29,107,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;padding:.8rem 0;gap:1rem}
+.logo{font-weight:800;letter-spacing:.5px;font-size:clamp(1.05rem,1rem + .5vw,1.35rem);color:#fff}
+.logo span{color:var(--accent)}
+.menu{display:flex;list-style:none;margin:0;padding:0;gap:1.4rem;font-size:.95rem}
+.menu a{padding:.3rem .1rem;border-bottom:2px solid transparent;transition:border-color .25s,color .25s}
+.menu a:hover,.menu a:focus-visible{color:var(--accent);border-color:var(--accent)}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:10px;padding:.35rem .8rem;font-size:1rem}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(26,18,64,.94),rgba(43,29,107,.72) 55%,rgba(107,76,214,.55)),
+    url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,8vw,6rem) 0;max-width:760px}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.6vw,3rem);line-height:1.25;margin:0 0 1rem}
+.hero p{color:#e6e2ff;margin:0 0 1.6rem;font-size:clamp(.95rem,.9rem + .35vw,1.08rem)}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.4);border-radius:999px;
+  padding:.25rem .9rem;font-size:.85rem;color:#f0edff;
+}
+.btn{
+  display:inline-block;border:none;border-radius:999px;
+  background:var(--accent);color:#2b1d6b;font-weight:700;
+  padding:.7rem 1.6rem;transition:transform .2s,box-shadow .2s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,185,58,.35)}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+
+/* section */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{max-width:720px;margin-bottom:2rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:2px}
+.sec-head h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);margin:.3rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(43,29,107,.05);
+  display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfc7f2}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#1a1a24}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.4}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.8rem;color:#6a6786}
+.meta em{font-style:normal;background:#efecfb;color:var(--brand);padding:.1rem .55rem;border-radius:999px}
+.actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fbfaff;border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.act:hover{background:#efecfb;border-color:#c9bff5;color:var(--brand)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.like.on{background:#d9463f;border-color:#d9463f}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem 1rem;font-size:.88rem;color:var(--ink-2);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+
+/* feature / split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h3{font-size:1.25rem;margin:.2rem 0 .8rem}
+.split p{color:var(--ink-2);margin:0 0 .9rem}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.ticks li{padding-left:1.5rem;position:relative;color:var(--ink-2)}
+.ticks li::before{content:"✧";position:absolute;left:0;color:var(--accent);font-weight:700}
+
+/* news list */
+.news{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;display:grid;grid-template-columns:88px 1fr;gap:1rem;align-items:start;
+  transition:border-color .25s,transform .25s;
+}
+.news-item:hover{border-color:#cfc7f2;transform:translateX(4px)}
+.news-item time{
+  font-weight:700;color:var(--brand);font-size:.85rem;border-right:2px solid #efecfb;padding-right:.6rem;
+}
+.news-item h3{margin:0 0 .3rem;font-size:1rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.2rem;
+  transition:border-color .25s;
+}
+.faq details[open]{border-color:#c9bff5}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  border-radius:22px;color:#fff;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,1.05rem + 1vw,1.7rem)}
+.subscribe p{margin:0;color:#ded8ff}
+.form{display:flex;gap:.6rem;flex-wrap:wrap}
+.form input{
+  flex:1 1 180px;border:none;border-radius:999px;padding:.7rem 1.1rem;font-size:.95rem;color:var(--ink);
+}
+.form input::placeholder{color:#9a95b8}
+.form .btn{flex:0 0 auto}
+.form-msg{width:100%;font-size:.85rem;color:var(--accent);min-height:1.2em}
+
+/* footer */
+footer{background:#181233;color:#c9c4e6;padding:2.6rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a:hover{color:var(--accent)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9c96c0;
+}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#181233;color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;
+    background:rgba(24,18,51,.98);
+    padding:.5rem 1.2rem 1rem;
+    display:none;
+  }
+  .menu.open{display:flex}
+  .menu li{border-bottom:1px solid rgba(255,255,255,.1)}
+  .menu a{display:block;padding:.75rem 0}
+  .g3,.g2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item time{border-right:none;border-bottom:2px solid #efecfb;padding:0 0 .3rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"188023神秘电影",
+  "url":"https://www.example.com/188023-mystery-film",
+  "description":"188023神秘电影开启暗夜观影世界，精选悬疑迷影片单、幕后解析与放映资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"188023神秘电影",
+    "logo":"https://www.example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo">188023<span>神秘电影</span></a>
+    <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#films">神秘片单</a></li>
+        <li><a href="#decrypt">影谜解码</a></li>
+        <li><a href="#news">放映资讯</a></li>
+        <li><a href="#faq">观影答疑</a></li>
+        <li><a href="#join">加入观影团</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <h1>188023神秘电影：在暗夜光影中，读懂每一帧谜题</h1>
+      <p>188023神秘电影是一处为悬疑影迷打造的暗夜观影场。我们把错综的线索、藏匿的伏笔与克制的惊悚编织成片单，让每一次观影都成为一场推理与情绪的共振。无论你偏爱冷峻犯罪、心理迷局，还是都市怪谈，这里都有一部值得反复推敲的谜题。</p>
+      <div class="hero-tags">
+        <span>悬疑迷踪</span><span>心理惊悚</span><span>都市怪谈</span><span>剧情反转</span>
+      </div>
+      <a href="#films" class="btn">浏览神秘片单</a>
+      <a href="#FAQ" class="btn ghost" style="margin-left:.6rem">查看观影答疑</a>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">MYSTERY FILM LIST</div>
+        <h2>188023神秘电影精选片单</h2>
+        <p>六部风格各异的神秘电影，覆盖暗夜叙事的不同切面。点击标签即可筛选，用点赞与收藏标记你的专属谜题。</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="crime" aria-pressed="false">犯罪迷踪</button>
+        <button class="chip" data-filter="psycho" aria-pressed="false">心理迷局</button>
+        <button class="chip" data-filter="urban" aria-pressed="false">都市怪谈</button>
+      </div>
+
+      <div class="grid g3" id="filmGrid">
+
+        <article class="card" data-cat="crime">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="188023神秘电影片单中的犯罪迷踪主题剧照：霓虹街角的夜行侦探" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《雾港第七夜》</h3>
+            <p>一桩港口失踪案在连续七个雨夜重演，侦探必须在天亮前找出那个总缺席的记忆缺口。</p>
+            <div class="meta"><em>犯罪迷踪</em><em>112 分钟</em></div>
+            <div class="actions">
+              <button class="act like" data-like="1">♡ 点赞 <b>128</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="psycho">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=60" alt="188023神秘电影心理迷局主题剧照：走廊尽头的一盏孤灯与模糊人影" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《镜中访客》</h3>
+            <p>失眠画家开始收到来自镜面另一侧的字条，她开始怀疑真正的自己早已被替换。</p>
+            <div class="meta"><em>心理迷局</em><em>98 分钟</em></div>
+            <div class="actions">
+              <button class="act like" data-like="1">♡ 点赞 <b>96</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="urban">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=60" alt="188023神秘电影都市怪谈主题剧照：凌晨空无一人的地铁站台" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《末班车不报站》</h3>
+            <p>末班地铁总在固定时刻多停一站，下车的人从此在城市里失去所有编号与记录。</p>
+            <div class="meta"><em>都市怪谈</em><em>87 分钟</em></div>
+            <div class="actions">
+              <button class="act like" data-like="1">♡ 点赞 <b>173</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="crime">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=800&q=60" alt="188023神秘电影犯罪迷踪主题剧照：深夜办公室里的旧档案与台灯" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《第九份证词》</h3>
+            <p>八份证词完美闭环，唯独第九份写着“那一晚没有任何人下雨”，真相自此翻转。</p>
+            <div class="meta"><em>犯罪迷踪</em><em>124 分钟</em></div>
+            <div class="actions">
+              <button class="act like" data-like="1">♡ 点赞 <b>141</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="psycho">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499346030926-9a72daac6c63?auto=format&fit=crop&w=800&q=60" alt="188023神秘电影心理迷局主题剧照：暴雨窗前凝视的侧脸" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《安眠处方》</h3>
+            <p>心理医生为病人开出第七个疗程后，病人醒来，早已坐在医生的位置上等待问诊。</p>
+            <div class="meta"><em>心理迷局</em><em>105 分钟</em></div>
+            <div class="actions">
+              <button class="act like" data-like="1">♡ 点赞 <b>88</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="urban">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60" alt="188023神秘电影都市怪谈主题剧照：薄雾中的老居民楼与亮灯窗口" loading="lazy"></div>
+          <div class="card-body">
+            <h3>《无号公寓》</h3>
+            <p>同一栋楼里，有人每天都在搬进搬出，却从未有任何住户登记过自己的门牌。</p>
+            <div class="meta"><em>都市怪谈</em><em>93 分钟</em></div>
+            <div class="actions">
+              <button class="act like" data-like="1">♡ 点赞 <b>115</b></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到符合该标签的影片，试试其他分类。</p>
+      <div class="actions" style="margin-top:1.4rem;justify-content:center">
+        <button class="act" id="shareBtn">🔗 复制本页链接</button>
+        <button class="act" id="submitBtn">✍ 推荐一部神秘电影</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="decrypt" style="background:#fff">
+    <div class="wrap split">
+      <div>
+        <div class="kicker" style="color:var(--brand-2);font-weight:700;letter-spacing:2px;font-size:.85rem">FILM DECODE</div>
+        <h3>影谜解码：188023神秘电影的三重叙事</h3>
+        <p>神秘电影的魅力不在惊吓，而在“看见”与“看错”之间的缝隙。我们整理了观影时最值得留意的三条线索，帮助你从被动观看转为主动解密。</p>
+        <ul class="ticks">
+          <li><strong>时间错位：</strong>把同一场戏的钟表、天色与收音机内容对照，往往能提前锁定反转点。</li>
+          <li><strong>语言缝隙：</strong>角色在情绪失控时那句不合逻辑的话，通常是剧本埋下的第二重真相。</li>
+          <li><strong>空间重复：</strong>走廊、镜子与楼梯的反复出现并非装饰，而是导演递给观众的推理坐标。</li>
+        </ul>
+        <p style="margin-top:1rem">在188023神秘电影的点评体系里，一部好谜题要有第二次观看的价值：第一次让情绪紧张，第二次让逻辑成立。</p>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=60" alt="188023神秘电影影谜解码配图：暗色影院座席与银幕光束" loading="lazy">
+        <figcaption style="font-size:.82rem;color:#6a6786;margin-top:.5rem">暗色场域中的光影组织，是神秘电影叙事节律的基础。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">SCREENING NEWS</div>
+        <h2>188023神秘电影放映资讯与影迷动态</h2>
+        <p>片单会更新，放映会会排期。这里记录与神秘电影相关的排片、修复、主题展映与影迷活动。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-18">12-18</time>
+          <div>
+            <h3>十二部旧片完成4K修复，暗夜质感更清晰</h3>
+            <p>本轮修复重点还原夜景层次与胶片颗粒，让观众更容易辨认神秘电影中那些被暗部吞掉的细节线索。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-10">12-10</time>
+          <div>
+            <h3>“错位之夜”主题连映开放预约</h3>
+            <p>连续三晚放映时间循环与身份置换题材，映后设有十五分钟线索对谈，鼓励观众带着自己的推理出场。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-27">11-27</time>
+          <div>
+            <h3>影迷问卷：你最想二刷哪一部谜题</h3>
+            <p>超过两千位观众参与投票，结局反转与开放式结尾成为两类最受关注的讨论方向。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">11-12</time>
+          <div>
+            <h3>声音设计专题：听出来的第二重剧情</h3>
+            <p>本期解析环境声与静默段落如何在无形中提示观众，把听觉当作推理的另一条通道。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>188023神秘电影观影答疑</h2>
+        <p>关于片单选择、观看方式与活动参与，这里给出最常见的回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>第一次接触神秘电影，应该从哪一部看起？</summary>
+          <p>建议从时长在九十分钟左右、线索结构清晰的影片入手，例如《末班车不报站》，先建立对伏笔的敏感度，再挑战叙事更复杂的作品。</p>
+        </details>
+        <details>
+          <summary>片单上的影片会定期更新吗？</summary>
+          <p>会。我们每季更新一轮精选片单，并保留少量经典谜题作为固定推荐，方便新观众随时找到入口。</p>
+        </details>
+        <details>
+          <summary>观看神秘电影时怎样避免被剧透？</summary>
+          <p>建议先只看影片简介与类型标签，映后再阅读解码与讨论。页面中的标签筛选只呈现类别信息，不包含关键情节。</p>
+        </details>
+        <details>
+          <summary>可以推荐我心中的神秘电影加入片单吗？</summary>
+          <p>当然可以。点击片单下方的推荐入口，填写片名与一句推荐理由即可，我们会定期整理观众推荐并入候选池。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <div class="kicker" style="color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.85rem">JOIN US</div>
+          <h2>加入188023神秘电影观影团</h2>
+          <p>每月一封暗夜影讯，包含新片片单、放映排期与影迷对谈摘要，帮助你在喧嚣之外安放一场安静的推理。</p>
+        </div>
+        <form class="form" id="subForm" novalidate>
+          <input type="email" id="email" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button type="submit" class="btn">订阅影讯</button>
+          <div class="form-msg" id="formMsg"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>188023神秘电影</h4>
+        <p style="margin:.3rem 0;font-size:.9rem">以悬疑为线索，以光影为暗号，打造面向影迷的神秘电影内容与放映平台。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#films">神秘片单</a></li>
+          <li><a href="#decrypt">影谜解码</a></li>
+          <li><a href="#news">放映资讯</a></li>
+          <li><a href="#faq">观影答疑</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>影迷服务</h4>
+        <ul>
+          <li><a href="#join">订阅影讯</a></li>
+          <li><a href="#films">片单推荐</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 188023神秘电影 · 暗夜观影指南</span>
+      <span>聚焦悬疑迷影 · 每帧皆有伏笔</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&menu.classList.contains('open')){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 */
+  var filters=document.getElementById('filters');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var noResult=document.getElementById('noResult');
+  filters.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn) return;
+    filters.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    var f=btn.dataset.filter, shown=0;
+    cards.forEach(function(card){
+      var ok=(f==='all'||card.dataset.cat===f);
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+    showToast('已按「'+btn.textContent+'」筛选片单');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('b');
+      var n=parseInt(numEl.textContent,10);
+      var on=btn.classList.toggle('on');
+      numEl.textContent=on?n+1:n;
+      btn.firstChild.textContent=on?'♥ 已赞 ':'♡ 点赞 ';
+      if(on) showToast('已为这部神秘电影点赞');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      if(on) showToast('已加入你的谜题收藏夹');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，快去分享谜题吧');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，快去分享谜题吧');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 推荐入口 */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    var name=prompt('请填写你想推荐的神秘电影名称：');
+    if(name&&name.trim()){
+      showToast('已收到《'+name.trim()+'》的推荐，感谢你的分享');
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var formMsg=document.getElementById('formMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.textContent='订阅成功，下一封暗夜影讯将送达你的邮箱。';
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
